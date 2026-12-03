@@ -1,4 +1,5 @@
-
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
     Scanner input=new Scanner(System.in);
 
@@ -128,7 +129,15 @@ void main() {
                 }
                 break;
             case 4:
-                Arrays.sort(arrayNum);
+                for(int i = 0 ; i < arrayNum.length;i++) {
+                    for (int j = i + 1; j < arrayNum.length; j++) {
+                        if (arrayNum[i] > arrayNum[j]) {
+                            int temp = arrayNum[i];
+                            arrayNum[i] = arrayNum[j];
+                            arrayNum[j] = temp;
+                        }
+                    }
+                }
                 System.out.print(Arrays.toString(arrayNum)+" Done sort array");
                 break;
             case 5:
